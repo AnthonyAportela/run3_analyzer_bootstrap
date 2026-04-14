@@ -1,0 +1,39 @@
+{
+  "branches": {
+    "cscRechitCluster_match_gLLP": {
+      "bins_filled": 1,
+      "bins_total": 3,
+      "counts": [
+        0,
+        110,
+        0
+      ],
+      "edges": [
+        -1.5,
+        -0.5,
+        0.5,
+        1.5
+      ],
+      "entries": 110,
+      "file_errors": [],
+      "forced_bins": false,
+      "missing_branch_files": 0,
+      "missing_tree_files": 0,
+      "overflow": 0,
+      "sample": "0, 0, 0, 0, 0, 0, 0, 0, 0, 0",
+      "underflow": 0,
+      "useless": true,
+      "x_max": 1.5,
+      "x_min": -1.5,
+      "y_log": false
+    }
+  },
+  "root_file": "../CMSSW_14_1_0_pre4/src/run3_llp_analyzer/DYto2Mu_test_MLL-50to120.root",
+  "root_files": [
+    "../CMSSW_14_1_0_pre4/src/run3_llp_analyzer/DYto2Mu_test_MLL-50to120.root"
+  ],
+  "root_inputs": [
+    "../CMSSW_14_1_0_pre4/src/run3_llp_analyzer/DYto2Mu_test_MLL-50to120.root"
+  ],
+  "tree": "MuonSystem"
+}
